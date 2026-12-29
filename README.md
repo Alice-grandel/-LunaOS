@@ -25,7 +25,9 @@
 
 ✦ Visão geral
 
-O LunaOS é um kernel independente, desenvolvido exclusivamente para arquiteturas ARM de 64 bits (AArch64), com foco inicial em plataformas como Raspberry Pi e Orange Pi. O projeto busca construir uma infraestrutura própria de baixo nível, com gerenciamento de memória, processos, interrupções, dispositivos, armazenamento e comunicação, operando diretamente sobre o hardware, sem depender de kernels existentes como Linux ou Unix.
+O LunaOS é um kernel independente, desenvolvido exclusivamente para arquiteturas ARM de 64 bits (AArch64), com foco inicial em plataformas como Raspberry Pi e Orange Pi. 
+
+O projeto busca construir uma infraestrutura própria de baixo nível, com gerenciamento de memória, processos, interrupções, dispositivos, armazenamento e comunicação, operando diretamente sobre o hardware, sem depender de kernels existentes como Linux ou Unix.
 
 O objetivo é levar esse projeto pessoal pra vida toda e manter sempre em constante evolução. 
 
