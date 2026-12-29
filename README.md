@@ -111,8 +111,6 @@ O objetivo é levar esse projeto pessoal pra vida toda e manter sempre em consta
 
 ## Licença
 
-As licenças do código-fonte e da identidade visual serão definidas separadamente.
-
 ---
 
 <div align="center">
