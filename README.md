@@ -25,9 +25,9 @@
 
 ✦ **Visão geral**
 
-O LunaOS é um sistema operacional independente para arquitetura ARM, atualmente em desenvolvimento para a plataforma Raspberry Pi.
+O **LunaOS** é um sistema operacional ARM independente, atualmente em desenvolvimento para a plataforma **Raspberry Pi**. Um kernel próprio, o projeto busca construir sua própria infraestrutura para gerenciamento de memória, processos, dispositivos, armazenamento e comunicação, operando diretamente sobre o hardware. 
 
-Com kernel próprio, o projeto busca construir sua própria infraestrutura para gerenciamento de memória, processos, dispositivos, armazenamento e comunicação, operando diretamente sobre o hardware.
+O objetivo é levar esse projeto pessoal pra vida toda e manter sempre em constante evolução. 
 
 ✦ Observação: Todo o código-fonte do LunaOS é desenvolvido manualmente, sem utilização de inteligência artificial para geração de código. Ferramentas de IA podem ser utilizadas exclusivamente como material de consulta e apoio aos estudos, mantendo a implementação, as decisões técnicas e o desenvolvimento sob responsabilidade humana.
 
