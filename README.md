@@ -7,7 +7,7 @@
     alt="LunaOS"
   />
 
-  <h3>Um sistema operacional independente.</h3>
+  <h3>Um Kernel independente.</h3>
   <p>Construído do zero. Projetado para evoluir.</p>
 
   <img src="https://img.shields.io/badge/RASPBARRY-EXPERIMENTAL-00DCC0?style=for-the-badge" />
