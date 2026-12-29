@@ -11,7 +11,7 @@
   <p>Construído do zero. Projetado para evoluir.</p>
 
   <img src="https://img.shields.io/badge/RASPBARRY-EXPERIMENTAL-00DCC0?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LANG-C%20%7C%20ASM-00DCC0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LANG-C++%20%7C%20ASM-00DCC0?style=for-the-badge" />
 
   <br><br>
 
@@ -42,7 +42,7 @@ O objetivo é levar esse projeto pessoal pra vida toda e manter sempre em consta
 ## ⌘ Tecnologias
 
 <div align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c++&logoColor=white" />
   <img src="https://img.shields.io/badge/Assembly-525252?style=flat-square" />
   <img src="https://img.shields.io/badge/GCC-555555?style=flat-square&logo=gnu&logoColor=white" />
   <img src="https://img.shields.io/badge/QEMU-FF6600?style=flat-square" />
@@ -68,7 +68,7 @@ O objetivo é levar esse projeto pessoal pra vida toda e manter sempre em consta
 <summary><b>Próximos marcos</b></summary>
 
 - [ ] Inicialização da arquitetura
-- [ ] Runtime C
+- [ ] Runtime C++
 - [ ] Gerenciamento de memória
 - [ ] Interrupções
 - [ ] Drivers
