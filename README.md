@@ -11,7 +11,6 @@
   <p>Construído do zero. Projetado para evoluir.</p>
 
   <img src="https://img.shields.io/badge/RASPBARRY-EXPERIMENTAL-00DCC0?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ARCH-x86_64 | AArch64-00DCC0?style=for-the-badge" />
   <img src="https://img.shields.io/badge/LANG-C%20%7C%20ASM-00DCC0?style=for-the-badge" />
 
   <br><br>
@@ -26,15 +25,12 @@
 
 ## ✦ Visão geral
 
-O **LunaOS** é um sistema operacional independente em desenvolvimento, com kernel próprio e arquitetura multiplataforma.
-
-Projetado para operar diretamente sobre o hardware, busca construir sua própria infraestrutura para gerenciamento de memória, processos, dispositivos, armazenamento e comunicação.
+O **LunaOS** é um sistema operacional ARM independente em desenvolvimento, um kernel próprio projetado para operar diretamente sobre o hardware da raspbarry pi e buscar construir sua própria infraestrutura para gerenciamento de memória, processos, dispositivos, armazenamento e comunicação.
 
 ## ⚙ Arquitetura
 
 | Plataforma | Arquitetura | Estado |
 |:--|:--:|:--|
-| PC / Desktop | `x86_64` | Planejada |
 | Raspberry Pi 4 | `AArch64` | Desenvolvimento inicial |
 
 ## ⌘ Tecnologias
