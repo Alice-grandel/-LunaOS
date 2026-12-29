@@ -1,4 +1,7 @@
+
 <h1 align="center">🌙 LunaOS</h1>
+
+<div align="center">
 
 <div align="center">
   <img
@@ -7,11 +10,25 @@
     alt="LunaOS"
   />
 
-  <h3>Um Kernel independente.</h3>
-  <p>Construído do zero. Projetado para evoluir.</p>
 
-  <img src="https://img.shields.io/badge/RASPBARRY-EXPERIMENTAL-00DCC0?style=for-the-badge" />
+  <!-- Logo animada -->
+  <img
+    width="280"
+    src="./assets/luna-logo.gif"
+    alt="LunaOS"
+  />
+
+  <!-- Texto animado -->
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=00DCC0&center=true&vCenter=true&width=435&lines=Desenvolvimento+independente;Arquitetura+ARM64;Constru%C3%ADdo+do+zero;C%2B%2B+%7C+Assembly"
+    alt="LunaOS typing animation"
+  />
+
+  <br><br>
+
+<img src="https://img.shields.io/badge/RASPBARRY-EXPERIMENTAL-00DCC0?style=for-the-badge" />
   <img src="https://img.shields.io/badge/LANG-C++%20%7C%20ASM-00DCC0?style=for-the-badge" />
+
 
   <br><br>
 
@@ -19,13 +36,13 @@
   <a href="#arquitetura">Arquitetura</a> •
   <a href="#desenvolvimento">Desenvolvimento</a> •
   <a href="#downloads">Downloads</a>
+
 </div>
 
 ---
-
 ✦ Visão geral
 
-O LunaOS é um kernel independente, desenvolvido para arquiteturas ARM de 64 bits (AArch64), com foco inicial em plataformas como Raspberry Pi e Orange Pi. 
+O kernel Luna é o coração desenvolvido para arquiteturas ARM de 64 bits (AArch64), ele gerenciar os recursos de hardware, controlar os componentes fundamentais do sistema e fornecer os serviços essenciais para a execução de sistemas operacionais em raspbarry pi.
 
 O projeto busca construir uma infraestrutura própria de baixo nível, com gerenciamento de memória, processos, interrupções, dispositivos, armazenamento e comunicação, operando diretamente sobre o hardware, sem depender de kernels existentes como Linux ou Unix.
 
