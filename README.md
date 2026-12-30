@@ -19,9 +19,9 @@
 
 ## ✦ Visão geral
 
-O **Luna Kernel** é o coração do LunaOS. Sua responsabilidade é gerenciar os recursos de hardware e controlar os componentes fundamentais do sistema, incluindo memória, processos, interrupções, dispositivos, armazenamento e comunicação.
+O **Kernel Luna** é o coração do LunaOS. Sua responsabilidade é gerenciar os recursos de hardware e controlar os componentes fundamentais do sistema, incluindo memória, processos, interrupções, dispositivos, armazenamento e comunicação.
 
-Desenvolvido para operar diretamente sobre o hardware, o Luna terá seu próprio núcleo, sem depender de kernels existentes, como Linux ou Unix.
+Desenvolvido para operar diretamente sobre o hardware da rasbarry pi e orange pi, o Luna terá seu próprio núcleo focado em arquitetura ARM (AARCH64), sem depender de kernels existentes, como Linux ou Unix.
 
 ## ✦ Ecossistema Luna
 
@@ -39,7 +39,7 @@ O objetivo é construir uma família de tecnologias com identidade própria, seg
 
 ## ✦ Filosofia do projeto
 
-O Luna é um projeto pessoal de longo prazo, criado com o propósito de estudar, experimentar e construir um sistema operacional próprio.
+O Luna é um projeto pessoal de longo prazo, criado com o propósito de estudar, experimentar e construir um sistema operacional próprio ao longo de anos.
 
 Não existe uma data definida para sua conclusão. A intenção é mantê-lo em constante evolução, acompanhando novas ideias, aprendizados e possibilidades técnicas.
 
@@ -55,8 +55,8 @@ Ferramentas de inteligência artificial podem ser utilizadas exclusivamente como
 
 | Plataforma | Arquitetura | Estado |
 |:--|:--:|:--|
-| PC | `x86_64` | Desenvolvimento inicial |
-| Raspberry Pi | `AArch64` | Planejado |
+| Raspberry Pi | `AArch64` | Desenvolvimento inicial |
+| PC | `x86_64` | ambiente planejado |
 
 ## ⌘ Tecnologias
 
@@ -75,53 +75,67 @@ Ferramentas de inteligência artificial podem ser utilizadas exclusivamente como
 ## 📁 Estrutura do projeto
 
 ```text
-Kernel-luna/
+LunaOS/
+│
 ├── arch/
-│   └── x86_64/
-│       ├── cpu/
-│       ├── interrupts/
-│       └── memory/
+│   └── aarch64/
+│       └── boot.S
+│
+├── assets/
+│   └── lunaOS.png
+│
 ├── boot/
-│   ├── limine/
-│   │   ├── BOOTX64.EFI
-│   │   └── limine-uefi-cd.bin
-│   └── limine.conf
+│   
+│
 ├── build/
-├── docs/
+│   ├── boot.o
+│   └── kernel8.elf
+│
 ├── drivers/
-│   └── keyboard/
-│       └── keyboard.c
+│   ├── keyboard.c
+│  
+│
 ├── include/
 │   ├── arch/
-│   ├── drivers/
-│   │   └── keyboard.h
 │   ├── kernel/
-│   └── limine.h
+│   └── drivers/
+│           └──  keyboard.h
+│
 ├── kernel/
-│   ├── luna.c
-│   └── panic.c
-├── lib/
+│   └── luna.c
+│
 ├── linker/
-├── mm/
+│   └── linker.ld
+│
+├── platform/
+│   └── raspberrypi/
+│       ├── pi3/
+│       ├── pi4/
+│       └── pi5/
+│
 ├── Makefile
-└── README.md
+│
+└── kernel8.img
 ```
 
 ### Organização dos diretórios
 
 | Diretório | Responsabilidade |
 |:--|:--|
-| `arch/x86_64/` | Código específico da arquitetura |
-| `boot/` | Inicialização e arquivos do Limine |
+| `arch/aarch64/` | Código específico da arquitetura ARM64 (AArch64) |
+| `assets/` | Recursos visuais do projeto |
+| `boot/` | Arquivos e configurações relacionados ao processo de boot de inicialização |
 | `build/` | Arquivos gerados durante a compilação |
 | `docs/` | Documentação técnica |
 | `drivers/` | Drivers de dispositivos |
 | `include/` | Cabeçalhos e interfaces |
-| `kernel/` | Núcleo do Luna |
-| `lib/` | Bibliotecas próprias |
+| `kernel/` | Núcleo do Luna Kernel |
+| `lib/` | Bibliotecas próprias do kernel |
 | `linker/` | Scripts de linkedição |
 | `mm/` | Gerenciamento de memória |
-
+| `platform/raspberrypi/pi3/` | Suporte específico à Raspberry Pi 3 |
+| `platform/raspberrypi/pi4/` | Suporte específico à Raspberry Pi 4 |
+| `platform/raspberrypi/pi5/` | Suporte específico à Raspberry Pi 5 |
 ---
 
 ## ◈ Desenvolvimento
