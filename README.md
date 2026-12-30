@@ -69,11 +69,15 @@ Ferramentas de inteligência artificial podem ser utilizadas exclusivamente como
 
 ## ◈ Desenvolvimento
 
-<details>
-<summary><b>Infraestrutura x86_64</b></summary>
+<Infraestrutura x86_64> 
+
 
 - [x] Estrutura inicial do projeto
-- [ ] Configuração da toolchain
+- [x] Preparação inicial da toolchain Limine
+- [x] Compilação do Limine v12
+- [x] Cópia dos arquivos UEFI do Limine
+- [x] Inclusão do cabeçalho do protocolo Limine
+- [ ] Configuração da toolchain de compilação do kernel
 - [ ] Configuração do ambiente de boot
 - [ ] Entry point em Assembly
 - [ ] Linker script
