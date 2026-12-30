@@ -5,10 +5,10 @@
   <img
   width="340"
   alt="LunaOS"
-  src="https://github.com/user-attachments/assets/1cd5b2c6-2504-4509-9591-8e3e2bc5727a"
+  src="https://github.com/user-attachments/assets/7512a89f-6ac1-4a80-af0e-17b906e5e097"
 />
 
-<br><br>
+<br>
 
 <img src="https://img.shields.io/badge/Kernel-Luna-00DCC0?style=for-the-badge" />
 <img src="https://img.shields.io/badge/LANG-C%20%7C%20ASM-00DCC0?style=for-the-badge" />
