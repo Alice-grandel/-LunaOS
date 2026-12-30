@@ -2,7 +2,11 @@
 
 <div align="center">
 
-<img width="280" src="https://github.com/user-attachments/assets/b2c7ecec-8f57-4af2-9da7-f291d9218aa0" alt="LunaOS" />
+  <img
+  width="340"
+  alt="LunaOS"
+  src="https://github.com/user-attachments/assets/1cd5b2c6-2504-4509-9591-8e3e2bc5727a"
+/>
 
 <br><br>
 
