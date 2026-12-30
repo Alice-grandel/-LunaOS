@@ -19,9 +19,10 @@
 
 ## ✦ Visão geral
 
-O **Kernel Luna** é o coração do LunaOS. Sua responsabilidade é gerenciar os recursos de hardware e controlar os componentes fundamentais do sistema, incluindo memória, processos, interrupções, dispositivos, armazenamento e comunicação.
+O **Kernel Luna** é o coração do sistema operacional LunaOS. Sua responsabilidade é gerenciar os recursos de hardware e controlar os componentes fundamentais do sistema,
+incluindo memória, processos, interrupções, dispositivos, armazenamento e comunicação.
 
-Desenvolvido para operar diretamente sobre o hardware da rasbarry pi e orange pi, o Luna terá seu próprio núcleo focado em arquitetura ARM (AARCH64), sem depender de kernels existentes, como Linux ou Unix.
+Desenvolvido para operar diretamente sobre o hardware da raspbarry pi e orange pi, o Luna terá seu próprio núcleo focado em arquitetura ARM (AARCH64), sem depender de kernels existentes, como Linux ou Unix.
 
 ## ✦ Ecossistema Luna
 
