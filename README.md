@@ -67,6 +67,68 @@ Ferramentas de inteligência artificial podem ser utilizadas exclusivamente como
 
 </div>
 
+📁 Estrutura do projeto
+
+Kernel-luna/
+│
+├── arch/
+│   └── x86_64/
+│       ├── cpu/
+│       ├── interrupts/
+│       └── memory/
+│
+├── boot/
+│   ├── limine/
+│   │   ├── BOOTX64.EFI
+│   │   └── limine-uefi-cd.bin
+│   │
+│   └── limine.conf
+│
+├── build/
+│
+├── docs/
+│
+├── drivers/
+│   └── keyboard/
+│       └── keyboard.c
+│
+├── include/
+│   ├── arch/
+│   │
+│   ├── drivers/
+│   │   └── keyboard.h
+│   │
+│   ├── kernel/
+│   │
+│   └── limine.h
+│
+├── kernel/
+│   ├── luna.c
+│   └── panic.c
+│
+├── lib/
+│
+├── linker/
+│
+├── mm/
+│
+├── Makefile
+└── README.md
+
+Organização
+
+Diretório| Responsabilidade
+"arch/x86_64/"| Código específico da arquitetura
+"boot/"| Inicialização e arquivos do Limine
+"build/"| Arquivos gerados durante a compilação
+"docs/"| Documentação técnica
+"drivers/"| Drivers de dispositivos
+"include/"| Cabeçalhos e interfaces
+"kernel/"| Núcleo do Luna
+"lib/"| Bibliotecas próprias
+"linker/"| Scripts de linkedição
+"mm/"| Gerenciamento de memória
+
 ## ◈ Desenvolvimento
 
 <Infraestrutura x86_64> 
