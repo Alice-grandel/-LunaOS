@@ -4,7 +4,6 @@
 
 <img width="280" src="https://github.com/user-attachments/assets/b2c7ecec-8f57-4af2-9da7-f291d9218aa0" alt="LunaOS" />
 
-
 <br><br>
 
 <img src="https://img.shields.io/badge/Kernel-Luna-00DCC0?style=for-the-badge" />
@@ -67,72 +66,64 @@ Ferramentas de inteligência artificial podem ser utilizadas exclusivamente como
 
 </div>
 
-📁 Estrutura do projeto
+---
 
+## 📁 Estrutura do projeto
+
+```text
 Kernel-luna/
-│
 ├── arch/
 │   └── x86_64/
 │       ├── cpu/
 │       ├── interrupts/
 │       └── memory/
-│
 ├── boot/
 │   ├── limine/
 │   │   ├── BOOTX64.EFI
 │   │   └── limine-uefi-cd.bin
-│   │
 │   └── limine.conf
-│
 ├── build/
-│
 ├── docs/
-│
 ├── drivers/
 │   └── keyboard/
 │       └── keyboard.c
-│
 ├── include/
 │   ├── arch/
-│   │
 │   ├── drivers/
 │   │   └── keyboard.h
-│   │
 │   ├── kernel/
-│   │
 │   └── limine.h
-│
 ├── kernel/
 │   ├── luna.c
 │   └── panic.c
-│
 ├── lib/
-│
 ├── linker/
-│
 ├── mm/
-│
 ├── Makefile
 └── README.md
+```
 
-Organização
+### Organização dos diretórios
 
-Diretório| Responsabilidade
-"arch/x86_64/"| Código específico da arquitetura
-"boot/"| Inicialização e arquivos do Limine
-"build/"| Arquivos gerados durante a compilação
-"docs/"| Documentação técnica
-"drivers/"| Drivers de dispositivos
-"include/"| Cabeçalhos e interfaces
-"kernel/"| Núcleo do Luna
-"lib/"| Bibliotecas próprias
-"linker/"| Scripts de linkedição
-"mm/"| Gerenciamento de memória
+| Diretório | Responsabilidade |
+|:--|:--|
+| `arch/x86_64/` | Código específico da arquitetura |
+| `boot/` | Inicialização e arquivos do Limine |
+| `build/` | Arquivos gerados durante a compilação |
+| `docs/` | Documentação técnica |
+| `drivers/` | Drivers de dispositivos |
+| `include/` | Cabeçalhos e interfaces |
+| `kernel/` | Núcleo do Luna |
+| `lib/` | Bibliotecas próprias |
+| `linker/` | Scripts de linkedição |
+| `mm/` | Gerenciamento de memória |
+
+---
 
 ## ◈ Desenvolvimento
 
-<Infraestrutura x86_64> 
-
+<details>
+<summary><b>Infraestrutura x86_64</b></summary>
 
 - [x] Estrutura inicial do projeto
 - [x] Preparação inicial da toolchain Limine
@@ -161,6 +152,8 @@ Diretório| Responsabilidade
 - [ ] Rede
 
 </details>
+
+---
 
 ## ↓ Downloads
 
